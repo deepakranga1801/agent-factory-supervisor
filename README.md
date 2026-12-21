@@ -44,4 +44,4 @@ The skill describes a full platform (orchestrator code, model gateways, storage,
 
 ## License
 
-No license is set yet. Add one if you want others to reuse this skill.
+MIT License. See [LICENSE](LICENSE).
